@@ -44,9 +44,9 @@ class RailwaySystem:
                 if train.train_no == train_no:
                     train.seats += 1
             del self.bookings[passenger_name]
-            print(f"✅ Ticket cancelled for {passenger_name}")
+            print(f"✅ Ticket cancelling for {passenger_name}")
         else:
-            print("❌ No booking found for this passenger!")
+            print("❌ No booking found for this passengers!")
 
     def show_bookings(self):
         print("\nCurrent Bookings:")
